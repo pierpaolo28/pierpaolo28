@@ -9,7 +9,9 @@
 
 GenAI @ Google and INSEAD Alumni with an interest in research areas such as Data Science, Machine Learning, and Product Development. Aside from my work activities, I am a [technical writer/editor](https://ppiconsulting.dev/) for publications such as [Towards Data Science](https://towardsdatascience.com/@pierpaoloippolito28).
 
-![](https://github.com/pierpaolo28/pierpaolo28/blob/master/timeline.gif)
+[![Pier Paolo Ippolito — 42s Living Desktop Video CV](https://github.com/pierpaolo28/pierpaolo28/blob/master/video-cv.gif?raw=true)](https://ppiconsulting.dev/Projects/video_cv.html)
+
+*42-second interactive Video CV built with open-source HTML5, Node.js, Playwright & FFmpeg — [watch in 1080p with sound & browse the source](https://ppiconsulting.dev/Projects/video_cv.html).*
 
 <details>
   <summary><b>Statistics about my profile</b> <i>(Click to expand!)</i></summary>
