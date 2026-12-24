@@ -11,8 +11,6 @@ GenAI @ Google and INSEAD Alumni with an interest in research areas such as Data
 
 [![Pier Paolo Ippolito — 42s Living Desktop Video CV](https://github.com/pierpaolo28/pierpaolo28/blob/master/video-cv.gif?raw=true)](https://ppiconsulting.dev/Projects/video_cv.html)
 
-*42-second interactive Video CV built with open-source HTML5, Node.js, Playwright & FFmpeg — [watch in 1080p with sound & browse the source](https://ppiconsulting.dev/Projects/video_cv.html).*
-
 <details>
   <summary><b>Statistics about my profile</b> <i>(Click to expand!)</i></summary>
   <br/>
